@@ -37,7 +37,7 @@
         "mocha":                  "10.2.0",
         "chai":                   "4.3.8",
         "babelify":               "10.0.0",
-        "@babel/core":            "7.22.11",
+        "@babel/core":            "7.29.6",
         "@babel/preset-env":      "7.22.10",
         "uglifyify":              "5.0.2",
         "browserify-header":      "1.1.0",
